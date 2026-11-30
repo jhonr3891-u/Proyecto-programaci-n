@@ -244,6 +244,7 @@ public class Ventana2 extends javax.swing.JFrame {
             float cantidad = Float.parseFloat(tfcant.getText());
             if (cantidad <= 0) {
                 javax.swing.JOptionPane.showMessageDialog(this, "La cantidad debe ser mayor a 0 L.", "Cantidad no válida", javax.swing.JOptionPane.WARNING_MESSAGE);
+            return;
             }
         
         // 1. Obtener el animal seleccionado en el ComboBox
