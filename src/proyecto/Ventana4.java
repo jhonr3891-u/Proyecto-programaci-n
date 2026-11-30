@@ -17,7 +17,9 @@ public class Ventana4 extends javax.swing.JFrame {
     /**
      * Constructor por defecto
      */
-    public Ventana4() {initComponents();
+    public Ventana4() {
+    initComponents();
+    this.setLocationRelativeTo(null);
     }
 
     /**
