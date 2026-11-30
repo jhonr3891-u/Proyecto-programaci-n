@@ -52,7 +52,8 @@ public class Ventana00 extends javax.swing.JFrame {
 
         jLabel2.setText("CON TU PRODUCCIÓN DE DERIVADOS LACTEOS");
 
-        jButton1.setBackground(new java.awt.Color(232, 201, 91));
+        jButton1.setBackground(new java.awt.Color(83, 107, 80));
+        jButton1.setForeground(new java.awt.Color(255, 255, 255));
         jButton1.setText("¡EMPECEMOS!");
         jButton1.addActionListener(this::jButton1ActionPerformed);
 
